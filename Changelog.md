@@ -1,3 +1,9 @@
+# Version 1.1.0.11 (2015-01-30)
+
+* Plugins can be recognized from a server during installation
+* Auto group plugins known by a server works during folder scan
+* Plugins can be updated with information from a server
+
 # Version 1.1.0.10 (2015-01-26)
 
 * Plugin and Userfolder is stored inside user folders to make it easier to share user folders across PCs while still making them easy to manage.
