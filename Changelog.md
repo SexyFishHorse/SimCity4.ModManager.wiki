@@ -1,3 +1,6 @@
+# Version 1.1.0.12 (2015-01-31)
+* Bugfix for error that would occur if you tried to open a plugin folder with a garbled remote plugin id.
+
 # Version 1.1.0.11 (2015-01-30)
 
 * Plugins can be recognized from a server during installation
