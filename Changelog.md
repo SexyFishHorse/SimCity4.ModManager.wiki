@@ -1,3 +1,7 @@
+# Version 1.1.0.13 (2015-02-09)
+* Fixed a bug that occured on launch after upgrading directly to version 1.1.0.12 from 1.1.0.10 or below.
+* Fixed a bug that occured when opening the plugin window on a folder that was previously saved in version 1.1.0.10.
+
 # Version 1.1.0.12 (2015-01-31)
 * Bugfix for error that would occur if you tried to open a plugin folder with a garbled remote plugin id.
 
