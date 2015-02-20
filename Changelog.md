@@ -1,3 +1,8 @@
+# Upcoming changes
+* Auto grouping of plugins is now significantly faster when it searches through a large amount of files.
+* Updating information on plugins from server now works faster when updating many plugins
+* Improved the file view in the folder scanner window to make it easier to identify files, folders and their structure
+
 # Version 1.1.0.13 (2015-02-09)
 * Fixed a bug that occured on launch after upgrading directly to version 1.1.0.12 from 1.1.0.10 or below.
 * Fixed a bug that occured when opening the plugin window on a folder that was previously saved in version 1.1.0.10.
