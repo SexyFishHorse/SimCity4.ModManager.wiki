@@ -1,4 +1,8 @@
-# Version 1.1.0.14-1.1.0.16 (2015-02-22)
+# Version 1.1.0.19 (2015-02-24)
+* Enabled the dependency check. You might have to go into the settings panel in order to enable the feature. You might have to run the check multiple times to identify cascading dependencies (dependencies for dependencies).
+* Improved the way updating and identifying new plugins works and reacts with the user interface.
+
+# Version 1.1.0.16 (2015-02-22)
 * Auto grouping of plugins is now significantly faster.
 * Updating information on plugins from server now works significantly faster.
 * Improved the file view when scanning for new files and folders
