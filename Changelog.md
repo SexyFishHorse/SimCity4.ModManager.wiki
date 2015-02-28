@@ -1,3 +1,6 @@
+# Version 1.1.0.20 (2015-02-28)
+* Improved error messages in the plugin window when trying to use a feature that has been disabled in the settings window.
+
 # Version 1.1.0.19 (2015-02-24)
 * Enabled the dependency check. You might have to go into the settings panel in order to enable the feature. You might have to run the check multiple times to identify cascading dependencies (dependencies for dependencies).
 * Improved the way updating and identifying new plugins works and reacts with the user interface.
